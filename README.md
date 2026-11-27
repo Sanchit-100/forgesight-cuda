@@ -7,10 +7,7 @@ produces anomaly masks, before/after previews, an offline HTML dashboard, and
 machine-readable results. Its application idea is a reproducible surface-quality
 inspection workbench, not a claim to invent a new filtering algorithm.
 
-The repository is a complete **CUDA at Scale Independent Project** submission:
-original CUDA kernels, C++17 CLI, dataset generator, independent CPU reference,
-tests, build/run scripts, and execution-evidence packaging. No Python, OpenCV,
-NPP, internet access, or downloaded dataset is needed to build or run it.
+No Python, OpenCV, NPP, internet access, or downloaded dataset is needed to build or run it.
 
 ## Algorithm
 
@@ -247,28 +244,4 @@ library-approval restrictions. No per-file copyright boilerplate is required.
 - `tests`, `scripts`, `.github/workflows`: validation and reproducible execution.
 - `SUBMISSION.md`: assignment title, publication instructions, and description.
 - `artifacts`: verified evidence archives intended for submission/version control.
-
-## Publish and submit
-
-Create an **empty public** repository named `forgesight-cuda` on your preferred
-Git host. Then run, replacing the remote URL with the repository you created:
-
-```bash
-git init
-git add CMakeLists.txt .gitignore .gitattributes .clang-format .github include src tests scripts README.md SUBMISSION.md LICENSE artifacts
-git commit -m "Add ForgeSight CUDA surface inspection and execution evidence"
-git branch -M main
-git remote add origin YOUR_ACTUAL_PUBLIC_REPOSITORY_GIT_URL
-git push -u origin main
-```
-
-The explicit add list excludes generated input data, local builds, and the
-original assignment PDF. Evidence archives remain tracked. Do not upload toolkits
-or credentials. Check the public repository in a logged-out browser, then paste
-its **main-page URL**, not a clone command or an uncreated placeholder.
-
-For the assignment, use the title/description in `SUBMISSION.md` and upload
-`artifacts/forgesight-execution.zip` (or the generated `.tar.gz`). Extract an
-archive before opening its HTML report so relative image links work.
-
 License: MIT.
