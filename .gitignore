@@ -1,0 +1,7 @@
+build*/
+data/
+results/
+.tools/
+*.user
+*.suo
+CUDA at Scale Independent Project Rubric.pdf
